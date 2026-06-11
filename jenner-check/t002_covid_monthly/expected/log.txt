@@ -1,0 +1,39 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA have
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote have (25 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table monthly_max created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=monthly_max
+
+NOTE: PROC PRINT completed: 8 observations printed, 5 variables
+NOTE: DATA have2
+
+
+NOTE: Read 25 rows from have.
+NOTE: Wrote have2 (25 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA streaks
+
+
+NOTE: Read 25 rows from have2.
+NOTE: Wrote streaks (25 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=streaks
+
+NOTE: PROC PRINT completed: 25 observations printed, 4 variables

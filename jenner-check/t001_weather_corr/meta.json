@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_weather_corr",
+  "source_file": "create_weatherreport.sas",
+  "source_blob_sha": "d66d9d93613da123bfd51182e3b69091314620b4",
+  "source_commit": "7d2fe6580e38cc9ed6e9d39d5dde16ce5cf95bf3",
+  "tier": "real_data",
+  "notes": "PROC CORR on 4 numerical columns from pre72h00_rct.csv (Japan Meteorological Agency weather observations, 1294 stations). The original script calls \\%importcsv to read the CSV with MS932 headers; here we embed the full dataset as DATALINES and run the same var4/var12/var19/var24 PROC CORR the author wrote in create_weatherreport.sas."
+}

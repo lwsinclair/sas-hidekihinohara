@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:11:42.903502+00:00",
+  "_captured_run_id": "r_019eb8bc93c077f29c828a512266ebf8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table monthly_max created.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 5 variables",
+    "NOTE: Wrote streaks (25 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

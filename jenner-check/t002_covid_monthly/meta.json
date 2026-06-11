@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_covid_monthly",
+  "source_file": "JSON.sas",
+  "source_blob_sha": "fd381dc826029bc4b7b5f31d050e527bf3e1fa97",
+  "source_commit": "7d2fe6580e38cc9ed6e9d39d5dde16ce5cf95bf3",
+  "tier": "real_data",
+  "notes": "Monthly aggregation and consecutive-case-increase streak analysis from JSON.sas. Original reads live COVID-19 data via PROC HTTP; this bundle uses DATALINES with simulated Japan 2020 data that exercises the same PROC SQL aggregation and DATA step DIF() streak logic the author wrote."
+}

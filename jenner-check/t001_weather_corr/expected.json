@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:10:58.425522+00:00",
+  "_captured_run_id": "r_019eb8bc89e47692b217611d72bd1f92",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.weather (1294 rows, 4 columns).",
+    "NOTE: PROC CORR data=work.weather",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
